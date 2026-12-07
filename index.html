@@ -243,6 +243,19 @@ body.go .hv{animation-play-state:running}
 .hv button b{width:30px;height:30px}
 }
 @media(max-width:800px) and (max-height:700px){.hv{top:78px}}
+
+/* ===== до/после: мобильная версия ===== */
+@media(max-width:860px){
+.cmp-grid{grid-template-columns:minmax(0,1fr);gap:0}
+.cmp-txt{display:contents}
+.cmp-txt .sub{order:1}.cmp-txt h2{order:2;max-width:none}.cmp-txt>p:not(.sub){order:3;margin-top:14px}
+.cmp{order:4;aspect-ratio:4/3;margin-top:30px;border-radius:18px;border:1px solid rgba(211,171,43,.35)}
+.chips{order:5;display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.chips button{padding:14px 10px;font-size:14px}
+.cmp .hd::after{width:44px;height:44px;margin:-22px;box-shadow:0 4px 16px rgba(0,0,0,.4)}
+.tag{bottom:12px;padding:6px 14px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;backdrop-filter:blur(6px)}
+.cmp .l{left:12px}.cmp .r{right:12px}
+}
 </style>
 </head>
 <body>
@@ -278,7 +291,7 @@ body.go .hv{animation-play-state:running}
 <div class="tabs" id="tabs"></div><ul class="pl-list" id="svc"></ul><p class="note" data-i="note"></p></div></section>
 
 <section class="sec dark" id="results"><div class="wrap cmp-grid">
-<div><p class="sub" data-i="n2"></p><h2 data-i="r_t"></h2><p data-i="r_p"></p>
+<div class="cmp-txt"><p class="sub" data-i="n2"></p><h2 data-i="r_t"></h2><p data-i="r_p"></p>
 <div class="chips"><button class="on" data-k="whitening" data-i="r_w"></button><button data-k="implants" data-i="r_i"></button></div></div>
 <div class="cmp" id="cmp"><div class="ly after" id="ia" role="img"></div><div class="ly top" id="ib"></div><div class="hd"></div><span class="tag l" data-i="before"></span><span class="tag r" data-i="after"></span></div>
 </div></section>
